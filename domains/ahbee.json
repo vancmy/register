@@ -1,0 +1,9 @@
+{
+    "owner": {
+        "username": "vancmy",
+        "email": "vancmy@gmail.com"
+    },
+    "record": {
+        "NS": ["athena.ns.cloudflare.com", "hayes.ns.cloudflare.com"]
+    }
+}
